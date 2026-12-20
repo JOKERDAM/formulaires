@@ -107,8 +107,6 @@ const handleSubmit = () => {
     return
   }
   
-  console.log('Form submitted:', formData)
-  
   // Réinitialiser le formulaire
   Object.keys(formData).forEach(key => {
     if (typeof formData[key] === 'boolean') {

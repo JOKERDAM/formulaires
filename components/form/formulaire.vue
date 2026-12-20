@@ -142,9 +142,6 @@ const handleSubmit = () => {
     return
   }
   
-  // Ici, vous pouvez ajouter la logique d'envoi du formulaire
-  console.log('Form submitted:', formData)
-  
   // Réinitialiser le formulaire après soumission
   Object.keys(formData).forEach(key => {
     if (typeof formData[key] === 'boolean') {
